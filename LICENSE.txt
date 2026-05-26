@@ -1,0 +1,22 @@
+NEO CUTTER - EULA / INFORMAÇÕES DE USO
+
+Software caseiro/independente de produtividade visual.
+
+Desenvolvido por Neandro Avelino
+LinkedIn: https://www.linkedin.com/in/neandro-avelino/
+
+Uso:
+- Ferramenta criada para auxiliar captura, recorte, marcação e compressão de imagens.
+- O software opera localmente no computador do usuário.
+- O software não envia imagens, dados ou arquivos para servidores externos.
+- O software não coleta dados pessoais.
+- O usuário é responsável pelos arquivos que captura, copia, salva ou compartilha.
+- Esta ferramenta não substitui validação manual em fluxos críticos de QA.
+
+Instalação/Atualização:
+- O instalador em lote sobrescreve a versão anterior no diretório local do usuário.
+- O aceite deste texto é solicitado apenas durante a instalação/atualização.
+- Após instalado, o app abre normalmente sem pop-ups de EULA.
+
+Observação:
+Por ser um software independente, o Windows SmartScreen ou antivírus pode exibir alerta ao executar versões novas/locais geradas por PyInstaller. Isso é comum em executáveis caseiros sem assinatura digital.
